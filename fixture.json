@@ -1,0 +1,32 @@
+{
+  "queries": {
+    "Q1": "Rent a floor sander on Saturday",
+    "Q2": "Borrow a soil pH meter",
+    "Q3": "Enroll in a tile repair workshop",
+    "Q4": "Find a manual for a bicycle torque wrench",
+    "Q5": "Exchange worn sewing machine needles"
+  },
+  "judgments": {
+    "Q1": {"tool-rentals": 3, "sanding-demo": 1, "weekend-hours": 2},
+    "Q2": {"soil-tool": 3, "garden-lending": 2},
+    "Q3": {"tile-workshop": 3, "workshop-calendar": 1},
+    "Q4": {"torque-manual": 3, "bicycle-tools": 1, "fastener-chart": 2},
+    "Q5": {}
+  },
+  "runs": {
+    "Catalog baseline": {
+      "Q1": ["sanding-demo", "bike-demo", "tool-rentals", "weekend-hours"],
+      "Q2": ["seed-catalog", "garden-lending", "soil-tool"],
+      "Q3": ["workshop-calendar", "painting-demo", "tile-workshop"],
+      "Q4": ["fastener-chart", "bicycle-tools", "furniture-tools", "torque-manual"],
+      "Q5": ["sewing-tools"]
+    },
+    "Intent reranker": {
+      "Q1": ["tool-rentals", "weekend-hours", "sanding-demo", "bike-demo"],
+      "Q2": ["soil-tool", "seed-catalog", "garden-lending"],
+      "Q3": ["tile-workshop", "workshop-calendar", "painting-demo"],
+      "Q4": ["torque-manual", "fastener-chart", "bicycle-tools"],
+      "Q5": ["sewing-tools"]
+    }
+  }
+}
